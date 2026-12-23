@@ -1,0 +1,14 @@
+Daily Life Dashboard - install on Android
+
+Android only installs a web app served from an https address. Opening index.html
+straight from your Downloads folder will not install it.
+
+1. Unzip this folder.
+2. Put all the files (not the zip) on any free static host, for example GitHub Pages
+   (needs a free GitHub account).
+3. Open the https address in Chrome on your phone.
+4. Chrome menu (three dots) > Add to Home screen > Install.
+
+After the first load it works offline. Your data stays in the phone's browser storage.
+Use Settings > Save backup now and then. To move data from the preview, save a
+backup there and restore it here.
